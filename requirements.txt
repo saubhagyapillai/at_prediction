@@ -1,7 +1,7 @@
-
 streamlit
 pandas
 numpy
 sqlalchemy
 pymysql
 scikit-learn
+feature_engine
